@@ -7,6 +7,12 @@
   "authors": ["Ch3225"],
   "contributors": ["xerca (Music Maker Mod)"],
   "license": "GPL-3.0-only",
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/fifteen-key-ensemble",
+    "sources": "https://github.com/Ch3225/fifteen-key-ensemble",
+    "issues": "https://github.com/Ch3225/fifteen-key-ensemble/issues"
+  },
+  "icon": "fifteen_key_ensemble.png",
   "environment": "*",
   "entrypoints": {
     "main": ["io.github.ch3225.fifteenkey.FifteenKeyMod"],

@@ -24,6 +24,8 @@
 | neoforge-1.21.1 | 1.2.1 以上（含 2.0.0） |
 | fabric-1.21.1 | 1.2.1 以上（含 2.0.0） |
 
+想要别的 Minecraft 版本或加载器？请到 [Issues](https://github.com/Ch3225/fifteen-key-ensemble/issues) 提一个，写明想要哪个版本。
+
 ## 目录结构
 
 ```

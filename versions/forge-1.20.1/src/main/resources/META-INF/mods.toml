@@ -1,11 +1,14 @@
 modLoader = "javafml"
 loaderVersion = "[47,)"
 license = "GPL-3.0-only"
+issueTrackerURL = "https://github.com/Ch3225/fifteen-key-ensemble/issues"
 
 [[mods]]
 modId = "fifteen_key_ensemble"
 version = "${version}"
 displayName = "Fifteen-Key Ensemble"
+displayURL = "https://www.curseforge.com/minecraft/mc-mods/fifteen-key-ensemble"
+logoFile = "fifteen_key_ensemble.png"
 authors = "Ch3225"
 credits = "Built on Music Maker Mod by xerca"
 description = '''A 15-key playing screen with play-along for the instruments of Music Maker Mod, plus multi-part scores with a staff editor, an ensemble music box and a metronome.'''

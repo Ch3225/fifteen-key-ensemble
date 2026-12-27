@@ -23,6 +23,8 @@ The fifteen-key layout is not our invention: it is inspired by an existing game,
 
 Forge 1.20.1 is the version that is play-tested. The others share the same code but have not been tested in game yet.
 
+Need another Minecraft version or loader? [Open an issue](https://github.com/Ch3225/fifteen-key-ensemble/issues) and say which one.
+
 ## Add your own preset scores
 
 Preset scores are plain JSON files in a data pack: `data/<namespace>/preset_scores/<id>.json`.
