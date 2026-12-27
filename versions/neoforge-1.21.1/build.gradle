@@ -1,0 +1,51 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+version = "neoforge-${minecraft_version}-${mod_version}"
+group = 'io.github.ch3225.fifteenkey'
+base { archivesName = 'fifteen_key_ensemble' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+sourceSets.main.java.srcDir '../../common/src/main/java'
+sourceSets.main.resources.srcDir '../../common/src/main/resources'
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+    }
+    mods {
+        fifteen_key_ensemble { sourceSet sourceSets.main }
+    }
+}
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+}
+
+// Music Maker：只在编译和开发运行时可见，不打进发布 jar。SuWiRk2o 是 Modrinth 上 NeoForge 1.21.1-1.2.1 那一版的版本 ID
+// （同一个版本号在 Modrinth 上可能对应多个加载器，用版本 ID 不会拿错）。
+dependencies {
+    compileOnly "maven.modrinth:music-maker-mod:${xercamusic_version}"
+    runtimeOnly "maven.modrinth:music-maker-mod:${xercamusic_version}"
+}
+
+processResources {
+    inputs.property 'version', mod_version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: mod_version }
+}
+
+tasks.named('jar', Jar).configure {
+    from('../../LICENSE') { rename { 'LICENSE_fifteen_key_ensemble' } }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+    options.compilerArgs << '-Xmaxerrs' << '1000'
+}

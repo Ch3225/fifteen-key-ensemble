@@ -1,0 +1,20 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:turkish_march\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

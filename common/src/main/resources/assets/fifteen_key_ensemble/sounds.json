@@ -1,0 +1,29 @@
+{
+  "finale_1": {
+    "subtitle": "fifteen_key_ensemble.subtitle.finale",
+    "sounds": [
+      {
+        "name": "fifteen_key_ensemble:finale_1",
+        "stream": false
+      }
+    ]
+  },
+  "finale_2": {
+    "subtitle": "fifteen_key_ensemble.subtitle.finale",
+    "sounds": [
+      {
+        "name": "fifteen_key_ensemble:finale_2",
+        "stream": false
+      }
+    ]
+  },
+  "finale_3": {
+    "subtitle": "fifteen_key_ensemble.subtitle.finale",
+    "sounds": [
+      {
+        "name": "fifteen_key_ensemble:finale_3",
+        "stream": false
+      }
+    ]
+  }
+}

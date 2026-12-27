@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "GPL-3.0-only"
+
+[[mods]]
+modId = "fifteen_key_ensemble"
+version = "${version}"
+displayName = "Fifteen-Key Ensemble"
+authors = "Ch3225"
+credits = "Built on Music Maker Mod by xerca"
+description = '''A 15-key playing screen with play-along for the instruments of Music Maker Mod, plus multi-part scores with a staff editor, an ensemble music box and a metronome.'''
+
+[[dependencies.fifteen_key_ensemble]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.fifteen_key_ensemble]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.fifteen_key_ensemble]]
+modId = "xercamusic"
+type = "required"
+versionRange = "[1.21.1-1.2.1,)"
+ordering = "AFTER"
+side = "BOTH"

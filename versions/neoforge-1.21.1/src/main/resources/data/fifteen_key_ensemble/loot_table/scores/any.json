@@ -1,0 +1,590 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:air_bwv1068\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:american_patrol\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:auld_lang_syne\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:ave_maria\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:blaue_donau\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:brahms_walzer_15\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:bridal_chorus\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:brindisi\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:canon_in_d\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:carmen_prelude\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:cello_suite_1_prelude\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:colonel_bogey\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:der_hoelle_rache\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:eine_kleine_nachtmusik\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:fantaisie_impromptu\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:frere_jacques\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:froehlicher_landmann\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:fur_elise\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:galop_infernal\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:happy_birthday\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:jingle_bells\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:joy_to_the_world\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:la_donna_e_mobile\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:le_cygne\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:little_swans\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:minuet_in_g\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:molihua\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:mondschein\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:morgenstimmung\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:nessun_dorma\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:nocturne_op9_2\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:nutcracker_march\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:ode_to_joy\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:oh_susanna\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:pathetique_adagio\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:prelude_op28_7\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:radetzky_marsch\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:raindrop_prelude\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:red_river_valley\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:romance_anonimo\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:sakura\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:santa_lucia\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:scarborough_fair\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:schubert_wiegenlied\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:silent_night\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:sonata_k545\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:songbie\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:swan_lake\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:symphony_5\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:traeumerei\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:turkey_in_the_straw\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:turkish_march\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:twinkle\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:ungarischer_tanz_5\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:we_wish_you_a_merry_christmas\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:wedding_march\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:wiegenlied\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:william_tell\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

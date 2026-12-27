@@ -1,0 +1,24 @@
+{
+  "parent": "fifteen_key_ensemble:main/three_parts",
+  "display": {
+    "icon": {
+      "id": "minecraft:written_book",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.fifteen_key_ensemble.signed.title"
+    },
+    "description": {
+      "translate": "advancements.fifteen_key_ensemble.signed.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

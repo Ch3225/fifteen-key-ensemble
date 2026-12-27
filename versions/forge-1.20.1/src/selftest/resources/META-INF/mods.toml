@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "GPL-3.0-only"
+
+# 开发用的客户端自检辅助 mod，不发布。只在设置了 JVM 属性 fifteen_key_ensemble.selftest 时动作（见 docs/notes/selftest-notes.md）。
+[[mods]]
+modId = "fifteen_key_ensemble_selftest"
+version = "1.0.0"
+displayName = "Fifteen-Key Ensemble self-test helper (dev only)"
+authors = "Ch3225"
+description = '''Development-only helper: opens the score editor, replays a scripted input sequence, saves screenshots and quits. Does nothing unless -Dfifteen_key_ensemble.selftest is set.'''
+# 服务端不需要它，客户端有没有都不影响联机
+displayTest = "IGNORE_ALL_VERSION"
+
+[[dependencies.fifteen_key_ensemble_selftest]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.fifteen_key_ensemble_selftest]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.fifteen_key_ensemble_selftest]]
+modId = "fifteen_key_ensemble"
+mandatory = true
+versionRange = "*"
+ordering = "AFTER"
+side = "CLIENT"

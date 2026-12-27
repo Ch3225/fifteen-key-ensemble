@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fifteen_key_ensemble:metronome"
+    }
+  ],
+  "result": {
+    "item": "xercamusic:metronome"
+  }
+}

@@ -1,0 +1,60 @@
+# 预置总谱自检（lane PU）：新建世界（创造）
+# A：创造栏 Music Maker 的标签：空白总谱后面跟着两个预置（小星星、友谊地久天长），悬停看提示（声部 + 乐器）
+# B：手里拿预置物品（只带 preset 键）-> 进背包后由服务端实例化成存好的总谱（有 id、没有 preset 键）
+# C：真实右键打开编辑器：友谊地久天长，看开头的弱起小节
+# D：把预置放进合奏音乐盒（第 1~3 格：竖琴 / 长笛 / 大提琴，Music Maker 乐器编号 1 / 11 / 10），播放：三种乐器都响
+world
+cmd gamerule doDaylightCycle false
+cmd time set day
+cmd tp @s ~ ~ ~ 0 35
+wait 20
+# ---- A ----
+inventory
+waitscreen CreativeModeInventoryScreen
+tab xercamusic
+wait 10
+shot a_creative_tab
+hoveritem fifteen_key_ensemble:score last
+wait 3
+shot a_hover_last_preset
+hoveritem fifteen_key_ensemble:score first
+wait 3
+shot a_hover_first
+key 256 0
+waitscreen none
+# ---- B ----
+hold fifteen_key_ensemble:score {preset:"fifteen_key_ensemble:auld_lang_syne"}
+waitms 800
+held full
+# ---- C ----
+use
+waitscreen ScoreEditorScreen
+waitms 500
+shot c_editor_auld_pickup
+key 256 0
+waitscreen none
+# ---- D ----
+boxplace 0 0 2
+waitms 300
+boxopen
+waitscreen MusicBoxScreen
+waitms 300
+boxput 0 preset:fifteen_key_ensemble:auld_lang_syne
+boxput 1 xercamusic:lyre
+boxput 2 xercamusic:flute
+boxput 3 xercamusic:cello
+waitms 300
+expectbox usable=3 status=2 clientStatus=2
+shot d_box_with_preset
+sounds reset
+boxbutton
+waitms 6000
+expectbox serverPlaying=yes statePlaying=yes status=3 clientStatus=3
+soundset 1 10 11
+sounds
+shot d_playing
+boxbutton stop
+waitms 700
+expectbox serverPlaying=no
+key 256 0
+waitscreen none

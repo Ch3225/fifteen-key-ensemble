@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "io.github.ch3225.fifteenkey.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "fifteen_key_ensemble-refmap.json",
+  "mixins": ["BlockItemMixin", "PlayerChunkSenderMixin", "ServerEntityMixin"],
+  "client": ["client.GameRendererMixin", "client.MinecraftMixin", "client.SoundEngineMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

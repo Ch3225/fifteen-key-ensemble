@@ -1,0 +1,156 @@
+# 编辑器三种模式 + 三项接入（lane N2，2026-12-14）。窗口 1280x720、GUI 2（640x360）。
+# 坐标、期望值由离线规划器按同样的操作算出（谱面排版与字体无关，和游戏里一致）：D:\tmp\N2\coords\src\...\core\editor\Plan.java
+# L：标题画面打开长谱：选择模式复制一个音，滚到谱尾，Ctrl+V 后谱面自动滚回播放位置标记；再滚走，Home 后也滚回来
+# 浏览（V）：点谱面 = 移动播放位置标记 + 试听；时值键 / 时值按钮不可用；空格从标记播放；Home
+# 选择（S）：单击、Ctrl+单击（click ... 0 2）、Shift+单击（click ... 0 1）、框选、↑、时值键 4、Delete、Ctrl+C、Ctrl+V 两次、Ctrl+X、Ctrl+A；Esc 链
+# 插入（N）：放四分 / 二分 / 八分三个音、↑ 调最后一个（琥珀色标记跟着走）、右键删除、休止模式（0）
+# 保存（Ctrl+S）、Esc 关闭、右键重新打开
+# ---- L：长谱，粘贴 / Home 把谱面滚到播放位置标记（不进世界）----
+window 1280 720
+scale 2
+open editor long
+waitms 300
+key 83 0
+click 233.4 80.0 0
+key 67 2
+scroll 400.0 200.0 -30
+expecteditor markerVisible=no playPos=0
+shot l0_scrolled_away
+key 86 2
+expecteditor playPos=480 markerVisible=yes sel=1
+shot l1_after_paste_scrolled_back
+scroll 400.0 200.0 -30
+expecteditor markerVisible=no
+key 268 0
+expecteditor playPos=0 markerVisible=yes
+shot l2_after_home
+key 256 0
+key 256 0
+key 256 0
+waitscreen TitleScreen
+# ---- 进世界：手里拿空白总谱，用 twinkle 打开（保存时存进手里的总谱）----
+world
+cmd gamerule doDaylightCycle false
+cmd time set day
+wait 20
+hold fifteen_key_ensemble:score
+open editor twinkle
+waitms 300
+expecteditor mode=VIEW sel=0 playPos=0 notes=28 dirty=no lastPlaced=none
+shot v0_view_idle
+# ---- 浏览：点谱面移动标记并试听；工具栏不可用；空格从标记播放；Home ----
+sounds reset
+click 321.3 67.5 0
+waitms 150
+expecteditor mode=VIEW playPos=2400 notes=28 sel=0
+sounds
+shot v1_view_click_marker
+key 52 0
+click 104.5 13.0 0
+expecteditor notes=28 dirty=no mode=VIEW
+sounds reset
+key 32 0
+waitms 1200
+shot v2_view_playing
+sounds
+key 32 0
+expecteditor playPos=2400
+key 268 0
+expecteditor playPos=0 markerVisible=yes
+# ---- 选择：单击、Ctrl+单击、Shift+单击、框选、↑、时值键、Delete、复制 / 粘贴两次、剪切、全选 ----
+key 83 0
+expecteditor mode=SELECT sel=0
+click 233.4 80.0 0
+expecteditor sel=1
+click 266.4 70.0 0 2
+expecteditor sel=2
+click 304.8 67.5 0 1
+expecteditor sel=3
+shot s1_ctrl_shift_click
+click 266.4 70.0 0 2
+expecteditor sel=2
+drag 226.4 48.0 289.9 86.0 0
+expecteditor sel=4
+shot s2_rectangle
+key 265 0
+expecteditor sel=4 dirty=yes notes=28
+shot s3_up_semitone
+key 90 2
+key 52 0
+expecteditor sel=4 notes=28
+shot s4_eighths
+key 90 2
+key 261 0
+expecteditor sel=0 notes=24
+shot s5_deleted
+key 90 2
+expecteditor sel=4 notes=28
+key 67 2
+click 412.6 133.0 0
+expecteditor sel=0 playPos=15360
+key 86 2
+expecteditor sel=4 playPos=17280 notes=32
+key 86 2
+expecteditor sel=4 playPos=19200 notes=36
+shot s6_paste_twice
+key 88 2
+expecteditor sel=0 notes=32
+key 65 2
+expecteditor sel=32
+shot s7_select_all
+# ---- Esc 链：选择模式有选中 -> 取消选中 -> 回浏览 ----
+key 256 0
+expecteditor mode=SELECT sel=0
+key 256 0
+expecteditor mode=VIEW
+# ---- 插入：撤销回原谱，放三种时值、调最后一个、右键删除、休止 ----
+key 78 0
+expecteditor mode=INSERT
+key 90 2
+key 90 2
+key 90 2
+expecteditor notes=28
+key 53 0
+move 412.6 138.0
+wait 3
+shot i0_ghost
+click 412.6 138.0 0
+expecteditor notes=29 lastPlaced=15360:67 mark=yes sel=0
+key 54 0
+click 396.6 133.0 0
+expecteditor notes=30 lastPlaced=15840:71 mark=yes
+key 52 0
+click 429.7 128.0 0
+expecteditor notes=31 lastPlaced=16800:74 mark=yes
+move 600 330
+wait 3
+shot i1_three_values
+key 265 0
+expecteditor notes=31 lastPlaced=16800:75 mark=yes
+shot i2_nudged_last
+click 369.1 138.0 1
+expecteditor notes=30 lastPlaced=16800:75 mark=yes
+shot i3_right_click_deleted
+key 48 0
+move 458.8 133.0
+wait 3
+shot i4_rest_ghost
+click 458.8 133.0 0
+expecteditor notes=30 lastPlaced=none mark=no
+key 48 0
+# ---- Esc：插入 -> 浏览；Ctrl+S 保存；Esc 关闭；重新打开 ----
+key 256 0
+expecteditor mode=VIEW lastPlaced=none mark=no
+key 83 2
+waitver 1
+expect hasid=yes ver=1 parts=1 notes0=30 fver=1
+shot m1_saved
+key 256 0
+waitscreen none
+use
+waitscreen ScoreEditorScreen
+waitms 300
+expecteditor mode=VIEW notes=30 dirty=no
+shot m2_reopened
+key 256 0
+waitscreen none

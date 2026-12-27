@@ -1,0 +1,41 @@
+# 乐器右键自检（lane HH -> FB，决策 #15）：主手 Music Maker 乐器 + 副手总谱右键 = 打开十五键界面，不再自动演奏
+# A：小提琴 + 副手总谱右键 -> 十五键界面（跟弹看副手的总谱），没有自动演奏、没有编辑器
+# B：换吉他、单声部总谱同样
+# C：副手是 Music Maker 乐谱 -> 保持 Music Maker 自己的自动演奏，不开界面
+world
+cmd gamerule doDaylightCycle false
+cmd time set day
+cmd tp @s ~ ~ ~ 0 -60
+window 854 480
+scale 2
+wait 20
+sounds reset
+# ---- A ----
+hold xercamusic:violin
+handoff score3
+use
+waitscreen FifteenKeyScreen
+waitms 1500
+expecthand state=none serverPlaying=no sources=0
+soundset
+shot a_keys_violin_score3
+key 256 0
+waitscreen none
+# ---- B ----
+hold xercamusic:guitar
+handoff score1
+use
+waitscreen FifteenKeyScreen
+waitms 500
+expecthand state=none serverPlaying=no sources=0
+shot b_keys_guitar_score1
+key 256 0
+waitscreen none
+# ---- C ----
+handoff sheet
+sounds reset
+use
+waitms 1500
+expecthand screen=none state=none serverPlaying=no
+sounds
+shot c_mm_sheet_autoplay

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "fifteen_key_ensemble",
+  "version": "${version}",
+  "name": "Fifteen-Key Ensemble",
+  "description": "A 15-key playing screen with play-along for the instruments of Music Maker Mod, plus multi-part scores with a staff editor, an ensemble music box and a metronome.",
+  "authors": ["Ch3225"],
+  "contributors": ["xerca (Music Maker Mod)"],
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["io.github.ch3225.fifteenkey.FifteenKeyMod"],
+    "client": ["io.github.ch3225.fifteenkey.FifteenKeyClient"]
+  },
+  "mixins": ["fifteen_key_ensemble.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_dep}",
+    "xercamusic": "*"
+  }
+}

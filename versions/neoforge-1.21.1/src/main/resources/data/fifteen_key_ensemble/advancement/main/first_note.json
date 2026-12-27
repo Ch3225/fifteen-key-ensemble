@@ -1,0 +1,24 @@
+{
+  "parent": "fifteen_key_ensemble:main/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:writable_book",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.fifteen_key_ensemble.first_note.title"
+    },
+    "description": {
+      "translate": "advancements.fifteen_key_ensemble.first_note.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+# 播放引擎自检（lane PB）：在开发客户端里新建世界，用 PlaybackServer 在玩家旁边播放两声部样例 duet（钢琴 14 + 大提琴 10）
+# A：播放 3 秒，按乐器数真正交给声音引擎的 Music Maker 声音，与计划里到时的提示数比较；停止后正在播的声道回到 0
+# B：播放中玩家传送到 2000 格外（客户端区块卸载 -> 声源删除），再传送回来（服务端在区块重新跟踪时补发 PlayStart -> 从当前进度接着播）
+world
+cmd gamerule doDaylightCycle false
+wait 20
+sounds reset
+expectplay active=0
+# ---- A ----
+playstart duet 2 0 0 14 10
+waitplay clientPlaying=yes
+waitms 3000
+playcheck 2
+expectplay sources=1 clientPlaying=yes serverPlaying=yes sync=ok
+sounds
+shot a_playing
+playstop
+waitms 700
+expectplay sources=0 sounding=0 serverPlaying=no active=0
+sounds
+# ---- B ----
+playstart duet 2 0 0 14 10
+waitplay clientPlaying=yes
+waitms 1500
+cmd tp @s ~2000 ~ ~
+waitplay sources=0
+waitms 500
+expectplay serverPlaying=yes active=0 srcChunk=no
+sounds reset
+cmd tp @s ~-2000 ~ ~
+waitplay clientPlaying=yes
+waitms 1500
+expectplay sources=1 serverPlaying=yes sync=ok
+sounds
+playstop
+waitms 700
+expectplay sources=0 sounding=0 serverPlaying=no active=0

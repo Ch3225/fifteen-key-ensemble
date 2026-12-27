@@ -1,0 +1,50 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{preset:\"fifteen_key_ensemble:santa_lucia\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{preset:\"fifteen_key_ensemble:le_cygne\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{preset:\"fifteen_key_ensemble:swan_lake\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{preset:\"fifteen_key_ensemble:little_swans\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "fifteen_key_ensemble:main/music_box_play",
+  "display": {
+    "icon": {
+      "item": "fifteen_key_ensemble:metronome"
+    },
+    "title": {
+      "translate": "advancements.fifteen_key_ensemble.ensemble.title"
+    },
+    "description": {
+      "translate": "advancements.fifteen_key_ensemble.ensemble.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+build/
+.gradle/
+run/
+run-gametest/
+run-selftest/
+selftest-dev-*.log
+# 开发环境用的 Music Maker jar（从本机 mods 目录复制，不提交）
+versions/*/libs/
+gametest-*.log
+*.iml
+.idea/
+out/
+dist/
+build-*.log
+build-summary.txt

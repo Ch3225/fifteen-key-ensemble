@@ -1,0 +1,84 @@
+{
+  "parent": "fifteen_key_ensemble:main/first_instrument",
+  "display": {
+    "icon": {
+      "id": "xercamusic:violin",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.fifteen_key_ensemble.all_instruments.title"
+    },
+    "description": {
+      "translate": "advancements.fifteen_key_ensemble.all_instruments.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "guitar": {
+      "trigger": "minecraft:impossible"
+    },
+    "lyre": {
+      "trigger": "minecraft:impossible"
+    },
+    "banjo": {
+      "trigger": "minecraft:impossible"
+    },
+    "drum": {
+      "trigger": "minecraft:impossible"
+    },
+    "cymbal": {
+      "trigger": "minecraft:impossible"
+    },
+    "drum_kit": {
+      "trigger": "minecraft:impossible"
+    },
+    "xylophone": {
+      "trigger": "minecraft:impossible"
+    },
+    "tubular_bell": {
+      "trigger": "minecraft:impossible"
+    },
+    "sansula": {
+      "trigger": "minecraft:impossible"
+    },
+    "violin": {
+      "trigger": "minecraft:impossible"
+    },
+    "cello": {
+      "trigger": "minecraft:impossible"
+    },
+    "flute": {
+      "trigger": "minecraft:impossible"
+    },
+    "saxophone": {
+      "trigger": "minecraft:impossible"
+    },
+    "piano": {
+      "trigger": "minecraft:impossible"
+    },
+    "oboe": {
+      "trigger": "minecraft:impossible"
+    },
+    "redstone_guitar": {
+      "trigger": "minecraft:impossible"
+    },
+    "french_horn": {
+      "trigger": "minecraft:impossible"
+    },
+    "bass_guitar": {
+      "trigger": "minecraft:impossible"
+    },
+    "trumpet": {
+      "trigger": "minecraft:impossible"
+    },
+    "redstone_piano": {
+      "trigger": "minecraft:impossible"
+    },
+    "organ": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

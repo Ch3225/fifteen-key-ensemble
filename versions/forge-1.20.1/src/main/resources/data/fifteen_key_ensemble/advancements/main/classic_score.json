@@ -1,0 +1,23 @@
+{
+  "parent": "fifteen_key_ensemble:main/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:chest"
+    },
+    "title": {
+      "translate": "advancements.fifteen_key_ensemble.classic_score.title"
+    },
+    "description": {
+      "translate": "advancements.fifteen_key_ensemble.classic_score.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

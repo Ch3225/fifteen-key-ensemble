@@ -1,0 +1,173 @@
+# 合奏音乐盒 第二版自检（决策 #13：声部展开、音量 / 开关、暂存区、“总谱”创造栏）。
+# 取代 musicbox-world.txt 里已过时的 C（红色格子）与 G（Music Maker 栏里的音乐盒）两段；其余段落（W/A/B/D/R/T）仍可用。
+# 约定：声部号从 1 起；菜单格号 0 = 总谱格，1..18 = 乐器格，19..45 = 背包，46..54 = 快捷栏，55..72 = 暂存区。
+# A：3 声部总谱，吉他 0（声部 1）/ 大提琴 10（声部 3），声部 2 空着：界面截图（427x240 与 320x240）、悬停滑条 / 开关
+# B：音量与开关：声部 1 音量 50% -> 声音音量比约 50%；声部 3 开关关掉 -> 只剩吉他响（播放中实时生效）；存档值与引擎值一致
+# C：拿走总谱 -> 乐器进暂存区（状态 6），再放总谱被拒；清空暂存区后能放回
+# D：18 声部总谱：翻页（第 1 页 / 第 5 页）、两种界面大小下的截图
+# E：创造栏“总谱”页的截图与悬停
+# 注意：boxinfo 里 mix= 是方块里存的 18 个声部（100 = 默认，100off = 关），clientMix= 是界面同步到的，engineMix= 是播放引擎里的。
+world
+cmd gamerule doDaylightCycle false
+cmd time set day
+cmd tp @s ~ ~ ~ 0 35
+wait 20
+boxplace 0 0 2
+hold fifteen_key_ensemble:music_box
+waitms 300
+# ---- A ----
+boxopen
+waitscreen MusicBoxScreen
+waitms 300
+expectbox status=0 clientStatus=0 usable=0 staging= mix=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100
+shot a0_empty
+boxput 0 score3
+boxput 1 xercamusic:guitar
+boxput 3 xercamusic:cello
+waitms 300
+expectbox usable=3 status=2 clientStatus=2 serverPlaying=no staging=
+window 854 480
+scale 2
+wait 10
+shot a1_score3_427x240
+boxslider 1 50 hover
+wait 3
+shot a2_hover_slider
+boxswitch 1 hover
+wait 3
+shot a3_hover_switch
+window 640 480
+scale 2
+wait 10
+shot a4_score3_320x240
+window 1280 720
+scale 2
+wait 10
+# ---- B ----
+boxslider 1 50
+waitms 400
+expectbox mix=50,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100
+shot b0_part1_half
+sounds reset
+boxbutton
+waitms 5000
+expectbox serverPlaying=yes status=3 clientStatus=3 engineMix=50,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100
+soundset 0 10
+soundvolinfo
+soundvolcmp 0 10 40 60
+shot b1_playing_part1_half
+# 播放中把声部 3 的开关关掉：之后只剩吉他
+boxswitch 3
+waitms 400
+expectbox serverPlaying=yes clientMix=50,100,100off,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100 engineMix=50,100,100off,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100
+sounds reset
+waitms 2500
+soundset 0
+shot b2_playing_part3_off
+boxbutton stop
+waitms 700
+expectbox serverPlaying=no status=2
+# 从头播放，声部 3 仍然关着（开关属于音乐盒，存着）
+sounds reset
+boxbutton
+waitms 4500
+soundset 0
+boxbutton stop
+waitms 500
+# 打开声部 3，音量还原
+boxswitch 3
+boxslider 1 100
+waitms 400
+expectbox mix=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100 clientMix=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100
+sounds reset
+boxbutton
+waitms 4500
+soundset 0 10
+boxbutton stop
+waitms 500
+# ---- C ----
+# 真实点击拿起总谱 -> 乐器搬进暂存区（0:吉他,1:大提琴）
+boxclick 0
+waitms 400
+expectbox status=6 clientStatus=6 slots= staging=0:xercamusic:guitar,1:xercamusic:cello stagingCount=2 clientStaging=0:xercamusic:guitar,1:xercamusic:cello
+shot c0_staging_after_removal
+boxhover 0
+wait 3
+shot c1_score_slot_tooltip_staging
+# 再放总谱：被拒（光标上的总谱还在）
+boxclick 0
+waitms 300
+expectbox slots= status=6
+shot c2_insert_refused
+# 总谱先放进背包第一格，再把暂存区的乐器一件件取走（不能往暂存区放东西）
+boxclick 19
+waitms 200
+boxclick 55
+boxclick 20
+boxclick 56
+boxclick 21
+waitms 400
+expectbox staging= stagingCount=0 clientStaging=
+# 暂存区空了：总谱放得回去（乐器不再回来）
+boxclick 19
+boxclick 0
+waitms 400
+# 乐器已经被取走，所以状态是“没有乐器”（1）而不是“停止”（2）
+expectbox usable=3 status=1 clientStatus=1 slots=0:fifteen_key_ensemble:score
+shot c3_inserted_again
+# ---- D ----
+boxput 0 score18
+waitms 300
+expectbox usable=18
+window 854 480
+scale 2
+wait 10
+boxhover 2
+wait 3
+shot d1_score18_page0_427x240
+boxpage 1
+wait 3
+shot d2_score18_page1_427x240
+boxpage 4
+wait 3
+expectbox page=4
+boxslider 17 25
+waitms 400
+shot d3_score18_page4_slider
+boxswitch 18
+waitms 400
+expectbox clientMix=100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,25,100off
+window 640 480
+scale 2
+wait 10
+shot d4_score18_page4_320x240
+boxpage 0
+wait 3
+shot d5_score18_page0_320x240
+boxhover 3
+wait 3
+shot d6_score18_320x240_hover_item
+key 256 0
+waitscreen none
+window 1280 720
+scale 2
+wait 10
+# ---- E ----
+inventory
+waitscreen CreativeModeInventoryScreen
+tab fifteen_key_ensemble:scores
+wait 5
+shot e1_scores_tab
+tab fifteen_key_ensemble:main
+wait 10
+hoveritem fifteen_key_ensemble:music_box
+wait 3
+shot e2_main_tab_hover_box
+hoveritem fifteen_key_ensemble:metronome
+wait 3
+shot e3_main_tab_hover_metronome
+tab xercamusic
+wait 5
+shot e4_music_maker_tab_blank_score_only
+key 256 0
+waitscreen none

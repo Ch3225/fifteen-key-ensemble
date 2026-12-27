@@ -1,0 +1,145 @@
+# 播放控制自检（lane PC，决策 #12）：合奏音乐盒界面的 ▶ ⏸ ■ 循环，和编辑器底栏的播放 / 暂停 / 停止 / 循环
+# 谱子：scoreshort = 单声部、3/4 拍、每拍一个音（0 / 0.5 / 1.0 s 起音）、全曲 1.5 秒，120 bpm；乐器格 1 = 吉他（乐器 0）
+# A：427x240 的界面截图（停止状态），悬停提示（播放、循环）
+# B：▶ 0.7 秒（响了 2 个音）→ ⏸：声音停、状态码 5、暂停位置保留；暂停期间静音；▶ 继续：只再响第 3 个音（不是从头来），播完结束
+# C：循环开：播 6 秒 -> 一直在播、没有结束脉冲、起音间隔均匀（循环接缝处也是 0.5 秒）；320x240 的截图；循环关 -> 放完这一遍就结束
+# D：■ 停止：静音、位置清零，再 ▶ 从头开始
+# E：编辑器（427x240）：底栏的播放 / 暂停 / 停止 / 循环；暂停保留播放头；继续；循环开关；停止
+# 从头播放前面有一个空小节（这里 3/4 拍 = 1.5 秒），下面的等待时间已算上；从暂停处继续没有空小节
+world
+cmd gamerule doDaylightCycle false
+cmd time set day
+cmd tp @s ~ ~ ~ 0 35
+wait 20
+boxplace 0 0 2
+hold fifteen_key_ensemble:music_box
+waitms 300
+# ---- A ----
+boxopen
+waitscreen MusicBoxScreen
+boxput 0 scoreshort
+boxput 1 xercamusic:guitar
+waitms 300
+window 854 480
+scale 2
+wait 10
+expectbox status=2 clientStatus=2 clientLoop=no loop=no pausedTicks=-1
+shot t01_stopped_427x240
+boxbutton play hover
+waitms 900
+shot t02_tip_play
+boxbutton loop hover
+waitms 900
+shot t03_tip_loop_off
+# ---- B ----
+sounds reset
+boxbutton play
+waitms 2200
+expectbox serverPlaying=yes statePlaying=yes status=3 clientStatus=3 serverLooping=no
+onsetcount 2 2
+soundset 0
+shot t04_playing
+boxbutton pause
+waitms 300
+expectbox serverPlaying=no statePlaying=no status=5 clientStatus=5
+boxinfo
+sounds reset
+waitms 1500
+onsetcount 0 0
+expectbox serverPlaying=no status=5 powering=no
+boxbutton play hover
+waitms 900
+shot t05_paused_tip_resume
+sounds reset
+boxbutton play
+waitms 1500
+onsetcount 1 1
+expectbox serverPlaying=no status=2 pausedTicks=-1
+# ---- C ----
+boxbutton loop
+waitms 300
+expectbox loop=yes clientLoop=yes
+boxbutton loop hover
+waitms 900
+shot t06_tip_loop_on
+sounds reset
+boxbutton play
+waitms 8000
+expectbox serverPlaying=yes statePlaying=yes status=3 clientStatus=3 serverLooping=yes powering=no clientLoopTicks=30
+boxinfo
+onsetgaps 9 500 80
+shot t07_loop_playing_427x240
+window 640 480
+scale 2
+wait 10
+shot t08_loop_playing_320x240
+window 854 480
+scale 2
+wait 10
+boxbutton loop
+waitms 300
+expectbox loop=no serverLooping=no
+waitms 2500
+expectbox serverPlaying=no status=2 serverLooping=no
+# ---- D ----
+sounds reset
+boxbutton play
+waitms 2300
+boxbutton stop
+waitms 300
+expectbox serverPlaying=no statePlaying=no status=2 clientStatus=2 pausedTicks=-1
+sounds reset
+waitms 1200
+onsetcount 0 0
+shot t09_stopped_again
+sounds reset
+boxbutton play
+waitms 1800
+onsetcount 1 1
+boxbutton pause
+waitms 200
+boxbutton stop
+waitms 200
+expectbox status=2 pausedTicks=-1
+key 256 0
+waitscreen none
+# ---- E ----
+window 854 480
+scale 2
+wait 10
+open editor twinkle
+wait 10
+expecteditor playing=no paused=no loop=no
+shot e1_editor_idle_427x240
+editorbtn play
+waitms 1500
+expecteditor playing=yes paused=no
+editorinfo
+shot e2_editor_playing
+editorbtn pause hover
+waitms 900
+shot e3_editor_tip_pause
+editorbtn pause
+waitms 300
+expecteditor playing=no paused=yes
+editorinfo
+waitms 1500
+editorinfo
+expecteditor playing=no paused=yes
+shot e4_editor_paused
+editorbtn play
+waitms 800
+expecteditor playing=yes paused=no
+editorinfo
+editorbtn loop
+expecteditor loop=yes
+editorbtn loop hover
+waitms 900
+shot e5_editor_loop_on
+editorbtn stop
+waitms 300
+expecteditor playing=no paused=no loop=yes
+editorbtn loop
+expecteditor loop=no
+shot e6_editor_stopped
+key 256 0

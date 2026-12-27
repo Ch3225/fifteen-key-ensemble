@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "fifteen_key_ensemble:score"
+    },
+    "title": {
+      "translate": "advancements.fifteen_key_ensemble.root.title"
+    },
+    "description": {
+      "translate": "advancements.fifteen_key_ensemble.root.description"
+    },
+    "frame": "task",
+    "background": "minecraft:textures/block/dark_oak_planks.png",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

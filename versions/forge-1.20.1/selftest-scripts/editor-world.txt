@@ -1,0 +1,147 @@
+# 进世界后的编辑器端到端自检（场景 A–G），1280×720、GUI 2、中文界面。
+# 运行：selftest-dev.cmd start <本文件> D:\tmp\X\final   然后   selftest-dev.cmd poll D:\tmp\X\final
+# 坐标是这个布局下的 GUI 坐标（见 docs\notes\selftest-notes.md）。每个 expect 不符就是 FAIL 行。
+#
+# ===== A 打开：拿空白总谱右键 → 编辑器显示一个声部的空乐谱 =====
+scale 2
+world
+hold fifteen_key_ensemble:score
+expect item=fifteen_key_ensemble:score hasid=no parts=0
+use
+waitscreen ScoreEditorScreen 10
+move 500 250
+wait 5
+shot a_open
+# ===== B 编辑 + 发声：四分 G4、二分 B4、八分 D5；选中 G4，↑ 两次；播放约 1 秒再停 =====
+sounds reset
+click 226 69 0
+wait 2
+sounds
+key 54 0
+click 266 64 0
+wait 2
+key 52 0
+click 292 59 0
+wait 2
+move 500 250
+wait 2
+shot b1_three_values
+key 53 0
+click 231 69 0
+wait 2
+shot b2_selected
+key 265 0
+key 265 0
+move 500 250
+wait 2
+shot b3_moved_up2
+waitms 600
+sounds reset
+click 14 348 0
+waitms 500
+shot b4_playing
+waitms 500
+sounds
+click 14 348 0
+waitms 500
+sounds
+shot b5_stopped
+# ===== C 保存往返：Ctrl+S → “总谱已保存”；物品有 id、ver 1、1 个声部 3 个音；存档文件存在 =====
+key 256 0
+move 500 250
+wait 3
+shot c1_before_save
+key 83 2
+waitver 1 10
+wait 2
+shot c2_saved
+expect hasid=yes ver=1 parts=1 notes0=3 src0=no file=yes fver=1 fparts=1 fnotes0=3
+key 256 0
+waitscreen none 5
+# ===== D 重新打开：显示存过的音；改标题、加第二声部（小提琴）；不按保存直接 Esc → 关闭时自动保存 =====
+use
+waitscreen ScoreEditorScreen 10
+move 500 250
+wait 5
+shot d1_reopened
+click 150 160 0
+type SelfTestSong
+key 257 0
+wait 2
+click 90 65 0
+wait 2
+click 150 128 0
+wait 2
+key 264 0
+key 264 0
+key 264 0
+key 264 0
+key 264 0
+key 264 0
+key 264 0
+key 264 0
+key 264 0
+wait 2
+shot d2_dropdown_violin
+key 257 0
+move 500 250
+wait 2
+shot d3_before_close
+key 256 0
+waitscreen none 5
+waitver 2 10
+expect ver=2 title=SelfTestSong parts=2 notes0=3 ins0=0 ins1=9 notes1=0 file=yes fver=2 fparts=2 ftitle=SelfTestSong
+# 关闭时试听已全部松开（淡出 3 tick）
+waitms 500
+sounds
+# ===== F 不改动就 Esc：不发保存，版本不变 =====
+use
+waitscreen ScoreEditorScreen 10
+move 500 250
+wait 5
+shot f1_reopened
+key 256 0
+waitscreen none 5
+waitms 1000
+expect ver=2 fver=2 parts=2 title=SelfTestSong
+# ===== E 合成的总谱：书 + 两张写过的 Music Maker 乐谱 → 总谱；打开后两个声部都有音；只改声部 1 并保存 =====
+merged MergedSong
+expect parts=2 src0=yes src1=yes
+use
+waitscreen ScoreEditorScreen 10
+move 500 250
+wait 5
+shot e1_part1
+expect hasid=yes ver=1 parts=2 notes0=5 notes1=2 src0=yes src1=yes
+click 75 65 0
+move 500 250
+wait 3
+shot e2_part2
+click 75 50 0
+wait 2
+click 326 64 0
+move 500 250
+wait 3
+shot e3_edited
+key 83 2
+waitver 2 10
+expect ver=2 parts=2 src0=no src1=yes notes0=6 notes1=2 fver=2 fnotes0=6 fnotes1=2
+key 256 0
+key 256 0
+waitscreen none 5
+# ===== G 创造模式物品栏：Music Maker 标签页（总谱在乐谱后面）、两种总谱的提示 =====
+inventory
+wait 5
+tab xercamusic
+move -1 -1
+wait 5
+shot g1_tab
+hoveritem fifteen_key_ensemble:score first
+wait 3
+shot g2_tooltip_blank
+hoveritem fifteen_key_ensemble:score last
+wait 3
+shot g3_tooltip_merged
+key 256 0
+waitscreen none 5
+leave

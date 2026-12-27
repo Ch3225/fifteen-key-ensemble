@@ -1,0 +1,23 @@
+{
+  "parent": "fifteen_key_ensemble:main/signed",
+  "display": {
+    "icon": {
+      "item": "minecraft:bookshelf"
+    },
+    "title": {
+      "translate": "advancements.fifteen_key_ensemble.ten_signed.title"
+    },
+    "description": {
+      "translate": "advancements.fifteen_key_ensemble.ten_signed.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

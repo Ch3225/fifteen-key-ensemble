@@ -1,0 +1,60 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:jingle_bells\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:silent_night\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:joy_to_the_world\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:we_wish_you_a_merry_christmas\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fifteen_key_ensemble:score",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{preset:\"fifteen_key_ensemble:nutcracker_march\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

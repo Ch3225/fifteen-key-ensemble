@@ -1,0 +1,167 @@
+# 合奏音乐盒自检（lane MB；2026-12-14 lane N2 补全）：新建世界，在玩家前方放一个合奏音乐盒
+# W：世界里的方块模型（不播放）从北、南、上方看；快捷栏里的物品图标
+# A：右键打开界面（真实客户端路径）；空盒的状态行；放三声部总谱（旋律 钢琴 / 和声 小提琴 / 低音 大提琴）+ 两件乐器
+#    （第 1 格吉他 0、第 3 格大提琴 10），第 2 格空着：声部号、空格里淡淡的小提琴图标、悬停提示
+# B：按 ▶ 播放 3 秒：真正响起来的只有吉他和大提琴（第 2 声部不演奏）；按 ■ 停止后声道归零（播放控制见 transport-world.txt）
+# C：换成已写的 Music Maker 乐谱（一个乐器格；第 3 格的大提琴搬进暂存区，决策 #13），▶ 播放、只有吉他响；
+#    播放中真实点击把第 1 格的吉他拿起来 -> 停止（状态：放入乐器才能播放）；放回去
+# D：读不出来的总谱（存储里没有）按 ▶ -> 状态码 4
+# R：关掉界面，方块下放红石块（上升沿）-> 开始；世界里看播放中的模型；拿走（下降沿）-> 不变；再放 -> 暂停（决策 #12：红石 = 播放 / 暂停）
+# S：18 声部总谱在 427x240 和最小的 320x240 界面大小下
+# G：创造模式物品栏：合奏音乐盒在我们自己的“十五键合奏”栏里（决策 #27）
+# T：放一个装着乐谱和小提琴、朝东的 Music Maker 原版音乐盒，手里拿着东西右键（真实客户端路径）-> 就地换成我们的、内容搬过来、打开我们的界面
+# 从头播放前面有一个空小节（120 bpm 4/4 = 2 秒），下面的等待时间已算上
+world
+cmd gamerule doDaylightCycle false
+cmd time set day
+cmd tp @s ~ ~ ~ 0 35
+wait 20
+boxplace 0 0 2
+hold fifteen_key_ensemble:music_box
+waitms 300
+# ---- W ----
+shot w1_idle_from_north
+cmd tp @s ~ ~ ~4 180 35
+waitms 300
+shot w2_idle_from_south
+cmd tp @s ~ ~ ~-4 0 35
+cmd tp @s ~ ~1 ~2 0 90
+waitms 300
+shot w3_idle_top
+cmd tp @s ~ ~-1 ~-2 0 35
+waitms 300
+# ---- A ----
+boxopen
+waitscreen MusicBoxScreen
+waitms 300
+expectbox status=0 clientStatus=0 usable=0
+shot a0_empty
+boxput 0 score3
+boxput 1 xercamusic:guitar
+boxput 3 xercamusic:cello
+waitms 300
+expectbox usable=3 status=2 clientStatus=2 serverPlaying=no
+shot a_score3
+boxhover 2
+wait 3
+shot a_hover_empty_part2
+boxhover 3
+wait 3
+shot a_hover_cello
+# ---- B ----
+sounds reset
+boxbutton
+waitms 5000
+expectbox serverPlaying=yes statePlaying=yes status=3 clientStatus=3
+soundset 0 10
+sounds
+shot b_playing
+boxbutton stop
+waitms 700
+expectbox serverPlaying=no statePlaying=no status=2 clientStatus=2
+expectplay active=0
+# ---- C ----
+boxput 0 sheet
+waitms 300
+expectbox usable=1 status=2 clientStatus=2
+sounds reset
+boxbutton
+waitms 3500
+expectbox serverPlaying=yes status=3 clientStatus=3
+soundset 0
+boxhover 3
+wait 3
+shot c0_sheet_playing_hover_unused
+boxclick 1
+waitms 500
+expectbox serverPlaying=no statePlaying=no status=1 clientStatus=1 slots=0:xercamusic:music_sheet staging=0:xercamusic:cello
+shot c1_took_instrument_stopped
+boxclick 1
+waitms 300
+expectbox status=2 clientStatus=2 slots=0:xercamusic:music_sheet,1:xercamusic:guitar staging=0:xercamusic:cello
+expectplay active=0
+# ---- D ----
+boxput 0 scoremissing
+waitms 300
+boxbutton
+waitms 500
+expectbox serverPlaying=no status=4 clientStatus=4
+shot d_unreadable
+boxput 0 sheet
+waitms 300
+# ---- R ----
+key 256 0
+waitscreen none
+sounds reset
+boxpower on
+waitms 3500
+expectbox serverPlaying=yes statePlaying=yes status=3
+soundset 0
+shot r1_playing_from_north
+cmd tp @s ~ ~1 ~2 0 90
+waitms 300
+shot r2_playing_top
+cmd tp @s ~ ~-1 ~-2 0 35
+boxpower off
+waitms 500
+expectbox serverPlaying=yes statePlaying=yes
+boxpower on
+waitms 500
+expectbox serverPlaying=no statePlaying=no status=5
+boxpower off
+waitms 300
+# ---- S ----
+boxopen
+waitscreen MusicBoxScreen
+boxput 0 score18
+waitms 300
+expectbox usable=18
+window 854 480
+scale 2
+wait 10
+boxhover 2
+wait 3
+shot s1_score18_427x240
+window 640 480
+scale 2
+wait 10
+boxpage 3
+wait 3
+boxhover 12
+wait 3
+shot s2_score18_320x240
+boxpage 0
+wait 3
+boxhover 3
+wait 3
+shot s3_score18_320x240_hover_item
+key 256 0
+waitscreen none
+window 1280 720
+scale 2
+wait 10
+# ---- G ----
+inventory
+waitscreen CreativeModeInventoryScreen
+tab fifteen_key_ensemble:main
+wait 5
+hoveritem fifteen_key_ensemble:music_box
+wait 3
+shot g_creative_tab
+key 256 0
+waitscreen none
+# ---- T ----
+boxorig 0 0 -2 east
+waitms 300
+expectbox block=xercamusic:music_box
+boxopen
+waitscreen MusicBoxScreen
+waitms 300
+expectbox block=fifteen_key_ensemble:music_box facing=east usable=1 slots=0:xercamusic:music_sheet,1:xercamusic:violin status=2 clientStatus=2
+held
+shot t_takeover_gui
+key 256 0
+waitscreen none
+cmd tp @s ~ ~ ~ 180 35
+waitms 300
+shot t_takeover_world

@@ -1,0 +1,117 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = "forge-${minecraft_version}-${mod_version}"
+group = 'io.github.ch3225.fifteenkey'
+base { archivesName = 'fifteen_key_ensemble' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+// 公共核心代码与资源（与 Minecraft 版本无关）
+sourceSets.main.java.srcDir '../../common/src/main/java'
+sourceSets.main.resources.srcDir '../../common/src/main/resources'
+
+// 服务端自动测试（Forge GameTest）。单独的源码集：不进发布 jar，只在 runGameTestServer 里和 main 一起作为 fifteen_key_ensemble 加载。
+sourceSets {
+    gametest {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+    // 客户端自检辅助 mod（fifteen_key_ensemble_selftest）：单独的源码集、单独的 jar（selftestJar），不进发布 jar，也不进 runGameTestServer。
+    // 只在设置了 JVM 属性 fifteen_key_ensemble.selftest 时动作，见 docs/notes/selftest-notes.md。
+    selftest {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+configurations {
+    gametestImplementation.extendsFrom implementation
+    gametestRuntimeOnly.extendsFrom runtimeOnly
+    selftestImplementation.extendsFrom implementation
+    selftestCompileOnly.extendsFrom compileOnly
+}
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    copyIdeResources = true
+    runs {
+        client {
+            workingDirectory project.file('run')
+            mods { fifteen_key_ensemble { source sourceSets.main } }
+        }
+        // 无界面的 GameTest 服务器：跑完 fifteen_key_ensemble 命名空间的测试后自己退出，有必需测试失败时退出码非 0
+        gameTestServer {
+            workingDirectory project.file('run-gametest')
+            property 'forge.enabledGameTestNamespaces', 'fifteen_key_ensemble'
+            mods {
+                fifteen_key_ensemble {
+                    source sourceSets.main
+                    source sourceSets.gametest
+                }
+            }
+        }
+        // 开发客户端里的自检（任务 runSelftestClient）：main + 自检辅助 mod + Music Maker，工作目录 run-selftest（git 忽略），
+        // 自检目录取环境变量 FIFTEEN_KEY_SELFTEST（空 = 辅助 mod 什么都不做，就是一个普通开发客户端）。
+        // 用法见 selftest-dev.cmd 和 docs/notes/selftest-notes.md。
+        selftestClient {
+            parent runs.client
+            workingDirectory project.file('run-selftest')
+            property 'fifteen_key_ensemble.selftest', (System.getenv('FIFTEEN_KEY_SELFTEST') ?: '')
+            args '--username', 'SelfTest', '--width', '1280', '--height', '720'
+            mods {
+                fifteen_key_ensemble { source sourceSets.main }
+                fifteen_key_ensemble_selftest { source sourceSets.selftest }
+            }
+        }
+    }
+}
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+    // 离线方案：把已安装的 Music Maker jar 复制到 libs/（不提交），按 [artifact]-[revision].jar 解析
+    flatDir { dir 'libs' }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    // Music Maker：main 编译时可见（compileOnly，不打进发布 jar；直接引用只在 io.github.ch3225.fifteenkey.mm 包里），
+    // 开发环境里一起运行（runClient / runGameTestServer）。jar 不在时 main 编译不过（mm 包需要它）。
+    if (project.hasProperty('xercamusic_version')) {
+        compileOnly fg.deobf("maven.modrinth:music-maker-mod:${xercamusic_version}")
+        runtimeOnly fg.deobf("maven.modrinth:music-maker-mod:${xercamusic_version}")
+        gametestImplementation fg.deobf("maven.modrinth:music-maker-mod:${xercamusic_version}")
+    } else if (file("libs/xercamusic-${minecraft_version}-${xercamusic_local_version}.jar").exists()) {
+        compileOnly fg.deobf("local:xercamusic-${minecraft_version}:${xercamusic_local_version}")
+        runtimeOnly fg.deobf("local:xercamusic-${minecraft_version}:${xercamusic_local_version}")
+        // 测试代码可以直接调用 MusicManager / NoteEvent
+        gametestImplementation fg.deobf("local:xercamusic-${minecraft_version}:${xercamusic_local_version}")
+    }
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    inputs.property 'version', mod_version
+    filesMatching(['META-INF/mods.toml']) { expand version: mod_version }
+}
+
+tasks.named('jar', Jar).configure {
+    from('../../LICENSE') { rename { 'LICENSE_fifteen_key_ensemble' } }
+    finalizedBy 'reobfJar'
+}
+
+// 自检辅助 mod 的 jar：build/libs/fifteen_key_ensemble_selftest-<version>.jar，和发布 jar 一样做 reobf（游戏里是 SRG 名）。
+// build 时一起生成（selftest-run.ps1 不构建，只拿这里的产物）。
+tasks.register('selftestJar', Jar) {
+    archiveBaseName = 'fifteen_key_ensemble_selftest'
+    from sourceSets.selftest.output
+    finalizedBy 'reobfSelftestJar'
+}
+reobf {
+    selftestJar {}
+}
+tasks.named('assemble') { dependsOn 'selftestJar' }
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

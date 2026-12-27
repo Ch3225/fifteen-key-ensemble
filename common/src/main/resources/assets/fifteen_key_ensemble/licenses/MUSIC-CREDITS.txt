@@ -1,0 +1,268 @@
+Preset scores: sources and licences
+
+All melodies are in the public domain. Accompaniments and instrumentation were arranged for this mod
+and are released under the same licence as the mod (GPL-3.0). "Notes" names the score the notes were
+taken from or compared with, and its licence. "Sources", where present, lists in detail what a tune
+was checked against.
+
+CC BY 4.0:    https://creativecommons.org/licenses/by/4.0/
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Mutopia Project: https://www.mutopiaproject.org/ (piece number N: /cgibin/piece-info.cgi?id=N)
+
+air_bwv1068 (Air (Orchestersuite Nr. 3, BWV 1068))
+  Work:  J. S. Bach, Orchestral Suite No. 3 in D major, BWV 1068, 2nd movement (Air), c. 1730, complete, with both repeats
+  Notes: Mutopia #242 (after the Bach-Gesellschaft edition, typeset by Jeff Covey), CC BY-SA 4.0
+
+american_patrol (American Patrol)
+  Work:  F. W. Meacham, American Patrol, march (1885): first strain, second strain, first strain da capo
+  Notes: Public-domain composition; tune checked against 5 transcriptions; not compared with an original edition
+  Sources: public-domain composition; tune written from 5 independent transcriptions that agree (T. Traub 2007, J. Chambers 2017, P. Hardy's Session Tunebook 2016, an anonymous tune book in the abc2book collection, OpenEWLD); not compared with an original edition
+
+auld_lang_syne (Auld Lang Syne)
+  Work:  Scottish folk melody, as sung since G. Thomson's collection of 1799
+  Notes: Public letter-note tables of the traditional tune
+
+ave_maria (Ave Maria (Ellens dritter Gesang), D 839)
+  Work:  F. Schubert, Ellens dritter Gesang ("Ave Maria"), D. 839 (Op. 52 No. 6), 1825, complete, all three stanzas
+  Notes: Mutopia #1054 (after C. F. Peters, vol. I, typeset by Ph. Raynaud), CC0
+
+blaue_donau (An der schönen blauen Donau)
+  Work:  J. Strauss II, An der schönen blauen Donau, Op. 314 (1866), Waltz No. 1 complete (both strains, each repeated)
+  Notes: Mutopia #519 (typeset by N. Kouremenos), CC BY-SA 4.0: first strain, arranged; second strain checked against 8 transcriptions
+  Sources: First strain: Mutopia #519 (main theme, after C. Mondrup, Werner Icking Music Archive), typeset by N. Kouremenos, CC BY-SA 4.0; tune, answering chords and harmony compared; transposed and arranged. Second strain: public-domain composition; tune written from 8 transcriptions that agree; not compared with an original edition (PDMX QmU254kYy482z4 flute quartet, Qmekq9ewfdCvhL string quartet, QmVP1bWsb3eeeC piano, QmXemNe8TULFpA; J. Chambers ABC index 201241494 and 201253816; thesession.org 4144; Wikifonia "Blue Danube")
+
+brahms_walzer_15 (Walzer op. 39 Nr. 15)
+  Work:  J. Brahms, Waltz in A-flat major, Op. 39 No. 15 (1865), complete
+  Notes: Mutopia #794 (typeset by Brian D. Rude, after the edition of R. Joseffy), CC0
+
+bridal_chorus (Treulich geführt (Brautchor))
+  Work:  Richard Wagner, Lohengrin, WWV 75 (1850), Act III, Bridal Chorus: introduction, main section, middle section, main section again
+  Notes: Public-domain composition; tune checked against 9 transcriptions; not compared with an original edition
+  Sources: public-domain composition; tune written from 9 transcriptions that agree; not compared with an original edition. Whole form: LilyArchive (four-part LilyPond) and the organ MIDI bridalch.mid (with its LotRO copies by Skjald and Liedwyn, counted as one source); introduction, main section and return also: mfiles.co.uk piano MIDI; main strain also: PDMX organ part, Wikifonia, tunebook jc_201256624, neonscribe lead sheet, d_plot marcia.xml, bm_vocal_themes theme 33
+
+brindisi (Libiamo ne' lieti calici)
+  Work:  G. Verdi, La traviata (1853), Act I, Brindisi "Libiamo ne' lieti calici", complete number (after a piano reduction)
+  Notes: Mutopia #1215 (piano transcription by N. Toledo, 1857-1869, typeset by Alberto Corella), CC0
+
+canon_in_d (Kanon in D-Dur)
+  Work:  J. Pachelbel, Canon and Gigue in D major, P. 37 (late 17th century), the Canon, complete
+  Notes: Mutopia #2047, typeset by Michael Fischer v. Mollard, CC BY 4.0; arranged (pad part added, last note lengthened)
+
+carmen_prelude (Carmen, Prélude)
+  Work:  G. Bizet, Carmen, Prelude to Act I (1875): the complete Allegro giocoso (march and Toreador song), with repeats
+  Notes: Mutopia #635 (piano reduction after Schirmer, 1895, typeset by Alex O'S), CC BY-SA 4.0
+
+cello_suite_1_prelude (Suite für Violoncello Nr. 1, BWV 1007 – Prélude)
+  Work:  J. S. Bach, Cello Suite No. 1 in G major, BWV 1007, 1st movement (Prélude), c. 1720, complete
+  Notes: Mutopia #517 (after Schirmer, 1916, typeset by A. Scherer), CC0; two soft accompanying parts added
+
+colonel_bogey (Colonel Bogey)
+  Work:  Kenneth J. Alford (F. J. Ricketts), Colonel Bogey March (1914), complete, with repeats
+  Notes: Public-domain composition; tune checked against 4 transcriptions; not compared with an original edition
+  Sources: Public-domain composition; tune written from 4 transcriptions that agree; not compared with an original edition. Compared: PDMX QmTrf9U (wind parts), cellist/Lilypond-Sheet-Music (arr. for clarinets and cello, notes compared only), Greonyral/lotro-songs bogey5 (LotRO, 5 parts), Wikifonia/OpenEWLD lead sheet (first strain)
+
+der_hoelle_rache (Der Hölle Rache kocht in meinem Herzen)
+  Work:  W. A. Mozart, Die Zauberflöte (The Magic Flute), K. 620, Act II, No. 14, aria of the Queen of the Night, complete aria (1791)
+  Notes: Mutopia #266 (2013/03/24; after C. F. Peters and other 19th-century editions, typeset by Deborah Lowrey), public domain / CC0
+
+eine_kleine_nachtmusik (Eine kleine Nachtmusik)
+  Work:  W. A. Mozart, Serenade No. 13 in G major, K. 525, 1st movement (1787), complete, with the exposition repeat
+  Notes: Mutopia #2230 (after Breitkopf & Haertel, 1883), CC0
+
+fantaisie_impromptu (Fantaisie-Impromptu, op. 66 – Moderato cantabile)
+  Work:  F. Chopin, Fantaisie-Impromptu, Op. 66 (1834, publ. 1855), middle section in D-flat major (bars 41-81, up to its last tonic cadence)
+  Notes: Mutopia #1693 (typeset by Guy D. Lederfein, after Herrmann Scholtz), CC0
+
+frere_jacques (Frère Jacques)
+  Work:  Traditional French round (18th century): the whole tune three times, as a march and a four-voice canon
+  Notes: Public-domain tune; checked against 4 transcriptions; not compared with an original edition
+  Sources: public-domain composition; tune written from 4 public transcriptions that agree (duets library, techneissa after Widor 1884, PDMX, Rilay9); not compared with an original edition
+
+froehlicher_landmann (Fröhlicher Landmann)
+  Work:  R. Schumann, Album für die Jugend, Op. 68 No. 10 "Fröhlicher Landmann, von der Arbeit zurückkehrend" (The Happy Farmer, 1848), complete
+  Notes: Mutopia #659 (typeset by Philippe Hézaine, after Peters), CC BY-SA 4.0; notes of the public-domain original only
+
+fur_elise (Für Elise)
+  Work:  L. van Beethoven, Bagatelle in A minor, WoO 59 (1810)
+  Notes: Mutopia #931 (after Breitkopf & Haertel, 1888), CC0
+
+galop_infernal (Galop infernal)
+  Work:  J. Offenbach, Orphée aux enfers, Act II, "Galop infernal" (Can-can) (1858), complete galop with repeats
+  Notes: Public-domain composition; tune checked against 9 transcriptions; not compared with an original edition
+  Sources: Public-domain composition; tune written from 9 transcriptions that agree; not compared with an original edition. Compared: PDMX QmXimg3N725CEV23 (piano, arr. G. J. Young), Wikifonia "The Can Can" (lead sheet), gaku-fu can_can.abc, J. Chambers ABC index 201259549 and 201278900, SBurrell23/Sheets can-can.abc, PDMX QmbZXP (flute), two LotRO MIDI transcriptions (avalkon/music Cancan-Solo, Greonyral/lotro-songs cancan)
+
+happy_birthday (Happy Birthday to You)
+  Work:  Mildred J. Hill, tune of "Good Morning to All" (1893), known as "Happy Birthday to You": whole tune, twice
+  Notes: Public-domain composition; tune checked against 6 transcriptions; not compared with an original edition
+  Sources: public-domain composition; tune written from 6 public transcriptions that agree in pitch (B. Gray, Rilay9, two tunebook copies in D, dhh1128, Red Jackets); not compared with an original edition
+
+jingle_bells (Jingle Bells)
+  Work:  J. L. Pierpont, "The One Horse Open Sleigh" (1857); refrain as sung since the 1890s
+  Notes: Wikibooks Liederbuch and a public ABC transcription (tune compared only)
+
+joy_to_the_world (Joy to the World)
+  Work:  Lowell Mason, "Joy to the World", tune Antioch (1839; words by Isaac Watts): complete, two stanzas
+  Notes: Public-domain composition; tune checked against 11 transcriptions; not compared with an original edition
+  Sources: Tune compared with OpenEWLD, Wikifonia (2), Open Hymnal, J. Chambers, T. Rose and P. Hardy transcriptions; public-domain composition; tune written from 11 transcriptions that agree; not compared with an original edition
+
+la_donna_e_mobile (La donna è mobile)
+  Work:  Giuseppe Verdi, Rigoletto (1851), Act III, "La donna è mobile": complete aria, both stanzas
+  Notes: Public-domain composition; tune checked against 4 transcriptions; not compared with an original edition
+  Sources: Public-domain composition; tune written from 4 transcriptions that agree; not compared with an original edition. Compared: PDMX QmQJXjY5 (piano, B flat), music21 corpus verdi/laDonnaEMobile.mxl (piano adaptation with the words, B flat; tune and bass compared only), PDMX QmTL9nN9 (tune with chords, F), J. Kerr, Merry Melodies vol. 4 (J. Chambers ABC 201241449, G)
+
+le_cygne (Le Cygne)
+  Work:  Camille Saint-Saëns, Le Carnaval des animaux (1886), No. 13 "Le Cygne", complete
+  Notes: Public-domain composition; tune checked against 4 transcriptions, piano part taken from one of them; not compared with an original edition
+  Sources: Public-domain composition; tune written from 4 transcriptions that agree, the composer's piano part from the cello-and-piano one; not compared with an original edition. Compared: PDMX QmPEfheD (cello and piano), QmWcCzfn (cello and two pianos), QmZTfXFU (violin and piano), Manza12/MMM swan.musicxml (violin and piano)
+
+little_swans (Танец маленьких лебедей)
+  Work:  P. I. Tchaikovsky, Swan Lake, Op. 20 (1877), Act II, Dance of the Little Swans (Danse des petits cygnes), complete
+  Notes: Public-domain composition; tune checked against 3 transcriptions; not compared with an original edition
+  Sources: Public-domain composition; tune written from 3 transcriptions that agree; not compared with an original edition. Compared: PDMX QmYMTppb (piano, three hands), PDMX QmXZNZ1b (flute trio, G minor), dniku/music score.ly (piano)
+
+minuet_in_g (Menuett in G-Dur)
+  Work:  C. Petzold, Minuet in G major, BWV Anh. 114 (before 1725)
+  Notes: Mutopia #75 (after the Bach-Gesellschaft edition), CC0
+
+molihua (茉莉花)
+  Work:  Chinese folk song Mo Li Hua (Jasmine Flower), in the form printed by John Barrow, Travels in China (1804)
+  Notes: J. Barrow, Travels in China (1804), p. 316, read from the plate (Project Gutenberg 28729); public-domain tune
+  Sources: Barrow 1804, p. 316 (plate image, Project Gutenberg 28729), read directly and compared with transcriptions of it (micooz/ossia, StasisArk, QuocDuy21-10/chess) and with Bantock, One Hundred Folksongs of All Nations (1911), no. 93 (techneissa/etude); public-domain tune; not the 1957 adaptation
+
+mondschein (Mondscheinsonate)
+  Work:  L. van Beethoven, Piano Sonata No. 14 in C-sharp minor, Op. 27 No. 2 "Moonlight" (1801), 1st movement, first section (bars 1-23)
+  Notes: Mutopia #276 (typeset by Stewart Holmes), CC BY-SA 2.5; notes of the public-domain original compared only
+
+morgenstimmung (Morgenstemning)
+  Work:  Edvard Grieg, Peer Gynt, Op. 23 (1875) / Suite No. 1, Op. 46 (1888), No. 1 "Morning Mood", complete
+  Notes: Public-domain composition; tune checked against 2 transcriptions and the composer's piano version; not compared with an original edition
+  Sources: Public-domain composition; tune written from 2 transcriptions that agree over the whole piece (2 more for parts of it); accompaniment from an encoding of the composer's own piano version; not compared with an original edition. Compared: op46-1.krn (Craig Sapp, 2008; copy in automata/ana-music), PDMX QmaoTg2H (violin), PDMX QmPUNHoP (piano, C major, abridged), PDMX QmQrg56j (guitar quartet, C major, abridged)
+
+nessun_dorma (Nessun dorma)
+  Work:  G. Puccini, Turandot (1926), Act III, aria "Nessun dorma" (complete aria, concert close)
+  Notes: Public-domain composition; tune checked against 7 transcriptions; not compared with an original edition
+  Sources: Public-domain composition; tune written from up to 7 transcriptions that agree (PDMX QmVhpfeU, QmUKx1Wm, QmcEdotK; Wikifonia; SBurrell23/Sheets; ArturoBarrios/MusicClassification; usef-kh/MidiDataset); bass and harmony from what they share; not compared with an original edition
+
+nocturne_op9_2 (Nocturne op. 9 n° 2)
+  Work:  F. Chopin, Nocturne in E-flat major, Op. 9 No. 2 (1832), complete
+  Notes: Mutopia #1590 (typeset by R. Biolcati Rinaldi, after Schirmer, 1881), CC BY-SA; notes of the public-domain original compared only
+
+nutcracker_march (Щелкунчик: Марш)
+  Work:  P. I. Tchaikovsky, The Nutcracker, Op. 71 (1892), Act I, March, complete
+  Notes: Public-domain composition; tune checked against 4 transcriptions; not compared with an original edition
+  Sources: public-domain composition; tune written from 4 transcriptions that agree; not compared with an original edition. Compared: piano MIDI nut1mrch (sequenced by R. J. Stratton, Jr.) and orchestral MIDI "marche" (both in usef-kh/MidiDataset), LotRO ABC "The Nutcracker Suite, March" (avalkon/music), Aneesh-Anand7 ABC tchmar
+
+ode_to_joy (Ode an die Freude)
+  Work:  L. van Beethoven, Symphony No. 9, Op. 125, 4th movement (1824)
+  Notes: Mutopia #528, CC0
+
+oh_susanna (Oh! Susanna)
+  Work:  Stephen Foster, Oh! Susanna (1848): verse and chorus, twice
+  Notes: Public-domain composition; tune checked against 2 transcriptions; not compared with an original edition
+  Sources: public-domain composition; tune written from 2 transcriptions that agree (OpenEWLD lead sheet; Nottingham Music Database, "Oh Susanna"); not compared with an original edition
+
+pathetique_adagio (Sonate pathétique – Adagio cantabile)
+  Work:  L. van Beethoven, Piano Sonata No. 8 in C minor "Pathétique", Op. 13 (1798), 2nd movement, complete
+  Notes: Mutopia #295 (typeset by Chris Sawer, after Berners, 1908, and Peters, 1910), CC0
+
+prelude_op28_7 (Prélude op. 28 n° 7)
+  Work:  F. Chopin, Prelude in A major, Op. 28 No. 7 (1839), complete
+  Notes: Mutopia #470 (typeset by Magnus Lewis-Smith, after Edition Peters), CC0
+
+radetzky_marsch (Radetzky-Marsch)
+  Work:  J. Strauss I, Radetzky-Marsch, Op. 228 (1848), complete: march, trio, march da capo
+  Notes: First piano edition (Haslinger, Vienna 1848), MEI encoding by Signature Sound Vienna (mdw), CC BY 4.0
+  Sources: After the first piano edition (Tobias Haslinger, Vienna 1848, plate 10996), MEI encoding by Signature Sound Vienna, mdw - University of Music and Performing Arts Vienna (W. Goebl), CC BY 4.0; tune also compared with their encoding of the Benjamin orchestral edition (1914)
+
+raindrop_prelude (Prélude op. 28 n° 15)
+  Work:  F. Chopin, Prelude in D-flat major, Op. 28 No. 15 "Raindrop" (1839), complete
+  Notes: Mutopia #471 (typeset by Magnus Lewis-Smith, after Edition Peters), CC0
+
+red_river_valley (Red River Valley)
+  Work:  Traditional North American song, Red River Valley: verse and chorus, complete, sung twice
+  Notes: Public-domain tune; checked against 7 transcriptions; not compared with an original edition
+  Sources: Tune compared with OpenEWLD, Wikifonia (2), Penguin Book of Canadian Folk Songs via folkinfo, PDMX and SBurrell23/Sheets transcriptions; public-domain composition; tune written from 7 transcriptions that agree in pitch (4 independent families); not compared with an original edition
+
+romance_anonimo (Romance)
+  Work:  Anonymous, Romance ("Spanish Romance") for guitar, 19th century: both sections repeated, then the first section again
+  Notes: Mutopia #795 (from a manuscript, typeset by Jeff Covey), CC BY-SA 4.0; da capo added
+
+sakura (さくらさくら)
+  Work:  Traditional Japanese song, Sakura Sakura (Edo period): complete tune, played twice
+  Notes: Public-domain tune; checked against 4 transcriptions; not compared with an original edition
+  Sources: public-domain composition; tune written from 4 public transcriptions that agree for bars 1-12; bars 13-14 follow two of them (E F B-A F | E), the other two read D E F | B-A F E; not compared with an original edition
+
+santa_lucia (Santa Lucia)
+  Work:  Teodoro Cottrau, Neapolitan song "Santa Lucia" (published 1849): complete, both halves with repeats, two stanzas
+  Notes: Public-domain composition; tune checked against 7 transcriptions; not compared with an original edition
+  Sources: Tune compared with OpenEWLD, "The Everyday Song Book" 1927 and other ABC transcriptions (J. Chambers), techneissa/etude (after Bantock 1911); public-domain composition; tune written from 4 transcriptions that agree note for note, 3 more differ in one note or in the last ending; not compared with an original edition
+
+scarborough_fair (Scarborough Fair)
+  Work:  Traditional English ballad, Scarborough Fair: complete tune, three stanzas
+  Notes: Public-domain tune; checked against 4 transcriptions; not compared with an original edition
+  Sources: public-domain composition; tune written from public transcriptions (The Session 36032 and 36035, two tunebook copies) that agree on the commonly sung version; not compared with an original edition; no recording or modern arrangement used
+
+schubert_wiegenlied (Wiegenlied, D 498)
+  Work:  F. Schubert, Wiegenlied "Schlafe, schlafe, holder, süßer Knabe", D. 498 (Op. 98 No. 2), 1816, complete, all three stanzas
+  Notes: Mutopia #1040 (typeset by Shogo Mori), CC0
+
+silent_night (Stille Nacht)
+  Work:  F. X. Gruber, "Stille Nacht" (1818)
+  Notes: Mutopia #1295, CC0
+
+sonata_k545 (Sonata facile, KV 545)
+  Work:  W. A. Mozart, Piano Sonata No. 16 in C major, K. 545 (1788), 1st movement (Allegro), complete, with both repeats
+  Notes: Mutopia #998 (typeset by Alejandro Sierra), CC BY-SA 4.0
+
+songbie (送别)
+  Work:  J. P. Ordway, "Dreaming of Home and Mother" (1868), in the form sung in China as "Songbie" (words by Li Shutong, 1915; the words are not included)
+  Notes: Tune as commonly sung in China, written down from memory; not compared with a printed score
+
+swan_lake (Лебединое озеро)
+  Work:  P. I. Tchaikovsky, Swan Lake, Op. 20, Act II, No. 10 Scene (1876)
+  Notes: Public ABC transcription, folktunefinder #192245 (tune compared only)
+
+symphony_5 (Sinfonie Nr. 5 c-Moll – 1. Allegro con brio)
+  Work:  Ludwig van Beethoven, Symphony No. 5 in C minor, Op. 67 (1808), 1st movement Allegro con brio, complete, with the exposition repeat
+  Notes: Mutopia #497 (typeset by M. Lewis-Smith, after Augener), CC0; two slips corrected from Mutopia #941, CC0
+  Sources: Mutopia #497 (piano reduction after the Augener edition, typeset by M. Lewis-Smith), CC0; two typesetting slips corrected from the full score Mutopia #941 (after Breitkopf & Haertel, typeset by S. Samelis), CC0
+
+traeumerei (Träumerei)
+  Work:  R. Schumann, Kinderszenen, Op. 15 No. 7 "Träumerei" (1838), complete, with the repeat of bars 1-8
+  Notes: Mutopia #504 (typeset by Ying-Chun Liu, after "Leichte Stücke", 1900), CC0
+
+turkey_in_the_straw (Turkey in the Straw)
+  Work:  Traditional American fiddle tune, Turkey in the Straw: both strains with repeats (A A B B), twice
+  Notes: Public-domain tune; checked against 6 transcriptions; not compared with an original edition
+  Sources: public-domain tune; written from the Nottingham Music Database and compared with P. Hardy's Session Tunebook 2016, The Session (41333) and three other transcriptions: strain A identical; strain B bar 6 follows the majority; not compared with an original edition
+
+turkish_march (Rondo alla turca)
+  Work:  W. A. Mozart, Piano Sonata No. 11 in A major, K. 331, 3rd movement "Alla turca" (c. 1783), complete, with all repeats
+  Notes: Mutopia #108 (typeset by R. Zedeler and C. Sawer), CC0
+
+twinkle (Ah! vous dirai-je, maman)
+  Work:  "Ah! vous dirai-je, maman", French folk melody (18th century)
+  Notes: Mutopia #2236 (W. A. Mozart, K. 265, theme), CC0
+
+ungarischer_tanz_5 (Ungarischer Tanz Nr. 5)
+  Work:  J. Brahms, Hungarian Dance No. 5, WoO 1 (1869), complete, with repeats
+  Notes: Public-domain composition; tune checked against 8 transcriptions; not compared with an original edition
+  Sources: Public-domain composition; tune written from 8 transcriptions that agree; not compared with an original edition. Compared: PDMX QmZ1qBZ (piano), QmQXdFd (violin), QmeY4rn (viola), Qmer9Jh (tuba and piano), Wikifonia lead sheet, LotRO transcriptions Greonyral/lotro-songs hungdance5 and avalkon/music HungarianDanceNo5 and Hungarian
+
+we_wish_you_a_merry_christmas (We Wish You a Merry Christmas)
+  Work:  Traditional English carol, We Wish You a Merry Christmas: complete (verse, "Good tidings", verse), sung twice
+  Notes: Public-domain tune; checked against 3 transcriptions; not compared with an original edition
+  Sources: Tune compared with OpenEWLD, Wikifonia, Wandering Whistler (T. Rose) and red-jackets-jazzband transcriptions; public-domain composition; tune written from 3 transcriptions that agree, others differ in 1-3 notes; not compared with an original edition; no modern arrangement used
+
+wedding_march (Hochzeitsmarsch)
+  Work:  F. Mendelssohn, A Midsummer Night's Dream, Op. 61 No. 9, Wedding March (1842), complete march section before the first Trio, with all repeats
+  Notes: Mutopia #2198 (organ transcription by T. Dubois), typeset by Alexander Brock, CC BY-SA 4.0; excerpt (up to the first Trio), arranged
+
+wiegenlied (Wiegenlied)
+  Work:  J. Brahms, Wiegenlied ("Guten Abend, gut' Nacht"), Op. 49 No. 4 (1868)
+  Notes: Mutopia #1037 (after the score at Indiana University), public domain; melody cross-checked with Mutopia #481, CC0
+
+william_tell (Guillaume Tell : Ouverture)
+  Work:  G. Rossini, Guillaume Tell (1829), overture, finale (Allegro vivace, "March of the Swiss Soldiers"), complete with repeats
+  Notes: Public-domain composition; tune checked against 4 transcriptions; not compared with an original edition
+  Sources: public-domain composition; tune written from 4 transcriptions that agree; not compared with an original edition. Complete finale: orchestral MIDI (D. Gaynor), piano MIDI "willtell" (both in usef-kh/MidiDataset), PDMX piano score QmZAKKQ; main strains also: LotRO ABC (Order of the Nameless). In the episodes, where the PDMX score is simplified, the two MIDI files agree

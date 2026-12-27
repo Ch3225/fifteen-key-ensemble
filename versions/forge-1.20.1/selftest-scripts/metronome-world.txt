@@ -1,0 +1,55 @@
+# 合奏节拍器自检（lane MT）：合奏音乐盒（两声部总谱：钢琴 + 小提琴）。手持演奏的右键入口已去掉（决策 #15），玩家不参加
+# A：布置；节拍器空闲时的样子（截图 a_idle）
+# C：右键节拍器 -> 预备拍（120 bpm 4/4 = 2 秒 4 下）期间只有节拍声（截图 c_countin_running：运行中的样子）；
+#    之后盒子的两件乐器一起起奏：mtonsets 比较各乐器第一个音的时刻（spreadMs）
+# D：潜行右键 -> 演奏中也打拍子：之后 2 秒里节拍声继续（约 4 下）
+# E：右键节拍器 -> 全部停止，之后没有任何声音（截图 e_stopped）
+world
+cmd gamerule sendCommandFeedback false
+cmd gamerule doDaylightCycle false
+cmd time set day
+window 854 480
+scale 2
+wait 20
+# ---- A ----
+boxplace 0 0 -3
+boxput 0 score2
+boxput 1 xercamusic:piano
+boxput 2 xercamusic:violin
+mtplace 2 0 0
+mtlook
+wait 10
+expectmt running=no stateRunning=no clicks=off
+shot a_idle
+# ---- C ----
+sounds reset
+mtuse
+expectmt running=yes leadIn=40 participants=1 hand=none readyAt=none
+waitms 1000
+mtonsets clicks 2 3
+soundset
+mtlook
+wait 2
+expectmt stateRunning=yes
+shot c_countin_running
+waitms 2500
+mtonsets countin 4 60
+soundset 9 14
+# ---- D ----
+mtuse sneak
+expectmt clicks=on running=yes notice=clicks_on
+sounds reset
+waitms 2000
+mtonsets clicks 3 5
+expectmt running=yes participants=1
+# ---- E ----
+mtuse
+waitmt running=no serverClick=no clientClick=no hand=none stateRunning=no
+expectbox serverPlaying=no statePlaying=no
+waitms 700
+sounds reset
+waitms 1500
+mtonsets clicks 0 0
+soundset
+wait 2
+shot e_stopped

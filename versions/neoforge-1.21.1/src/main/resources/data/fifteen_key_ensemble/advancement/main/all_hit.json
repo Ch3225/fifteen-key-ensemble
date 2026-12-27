@@ -1,0 +1,24 @@
+{
+  "parent": "fifteen_key_ensemble:main/follow_complete",
+  "display": {
+    "icon": {
+      "id": "minecraft:rabbit_foot",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.fifteen_key_ensemble.all_hit.title"
+    },
+    "description": {
+      "translate": "advancements.fifteen_key_ensemble.all_hit.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

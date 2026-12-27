@@ -1,0 +1,23 @@
+{
+  "parent": "fifteen_key_ensemble:main/follow_complete",
+  "display": {
+    "icon": {
+      "item": "minecraft:clock"
+    },
+    "title": {
+      "translate": "advancements.fifteen_key_ensemble.egg_serenade.title"
+    },
+    "description": {
+      "translate": "advancements.fifteen_key_ensemble.egg_serenade.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

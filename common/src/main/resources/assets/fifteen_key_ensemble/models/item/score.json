@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "fifteen_key_ensemble:item/score"
+  }
+}

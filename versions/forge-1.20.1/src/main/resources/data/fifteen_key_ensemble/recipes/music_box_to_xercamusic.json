@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "fifteen_key_ensemble:music_box"
+    }
+  ],
+  "result": {
+    "item": "xercamusic:music_box"
+  }
+}

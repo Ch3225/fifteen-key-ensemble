@@ -1,0 +1,23 @@
+{
+  "parent": "fifteen_key_ensemble:main/first_instrument",
+  "display": {
+    "icon": {
+      "item": "fifteen_key_ensemble:music_box"
+    },
+    "title": {
+      "translate": "advancements.fifteen_key_ensemble.music_box_play.title"
+    },
+    "description": {
+      "translate": "advancements.fifteen_key_ensemble.music_box_play.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
